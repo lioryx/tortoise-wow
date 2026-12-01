@@ -1,0 +1,25 @@
+[ModCampingConf]
+###################################################################################################
+# INFINITE CAMPING & PROFESSION DECORATIONS MODULE CONFIGURATION
+###################################################################################################
+
+# Enable the Camping & Profession Decorations system (1 = enabled, 0 = disabled)
+Camping.Enable = 1
+
+# Maximum distance (in yards) around a Campfire for placing decorations and resting
+Camping.CampfireRadius = 10.0
+
+# Minimum distance (in yards) required between two player-built Campfires
+Camping.MinCampfireDistance = 20.0
+
+# Seconds a player must sit/sleep near an active Campfire to gain the 1-hour Camp Buffs
+Camping.RestRequiredSec = 60
+
+# Shared cooldown (in seconds) between placing Camp Decorations per player (default: 3600 = 1 hour)
+Camping.SharedCooldownSec = 3600
+
+# Maximum active Camp Decorations a single player can place around the same Campfire
+Camping.MaxPropsPerPlayer = 1
+
+# Restrict Camp Buffs & Feast Tables to the Campfire owner's party/raid (0 = all friendly players, 1 = party/raid only)
+Camping.PartyOnlyBuffs = 0

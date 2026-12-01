@@ -26,3 +26,7 @@ endif()
 if (USE_REALMMERGE)
 add_subdirectory(RealmMerge)
 endif()
+
+if (WIN32 AND CMAKE_SIZEOF_VOID_P EQUAL 4)
+add_subdirectory(camping_patch_builder)
+endif()
